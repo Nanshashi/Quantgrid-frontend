@@ -11,7 +11,6 @@ function AboutPage() {
       <Navbar />
       <Hero />
       <Team />
-      <OpenAccount />
       <Footer />
     </>
   );
